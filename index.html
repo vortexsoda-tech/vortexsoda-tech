@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pixel Birthday 🎂</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎉 LEVEL UP! 🎉<br>It's [Name]'s Birthday</h1>
+
+    <img src="stardew_cake.png" class="pixel-img" alt="pixel heart">
+
+    <div class="buttons">
+      <button onclick="showSection('message')">START 🎉</button>
+      <button onclick="showSection('photos')">MEMORIES 📸</button>
+      <button onclick="showSection('secret')">SECRET ⭐</button>
+    </div>
+
+    <div id="message" class="section hidden">
+      <p>Happy Birthday 🧁<br>
+      You make life more fun just by existing.<br>
+      I’m really glad you’re here 💗</p>
+    </div>
+
+    <div id="photos" class="section hidden">
+      <img src="assets/photos/photo1.jpg">
+      <img src="assets/photos/photo2.jpg">
+    </div>
+
+    <div id="secret" class="section hidden">
+      <p>🎁 Achievement Unlocked:<br>
+      Best Human Ever</p>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
